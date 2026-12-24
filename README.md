@@ -5,6 +5,10 @@ API REST de gestion d'étudiants illustrant `@RestController`, les verbes HTTP,
 
 📄 **Rapport : [docs/RAPPORT-TP08.md](docs/RAPPORT-TP08.md)**
 
+## Aperçu
+
+![Appels a l API REST](docs/screenshots/tp8-api.png)
+
 ## Lancer
 
 ```powershell

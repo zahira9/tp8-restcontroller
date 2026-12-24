@@ -73,6 +73,8 @@ modification puis suppression (204).
 
 ### Appels réels (application démarrée sur le port 8095)
 
+![Appels a l API REST](screenshots/tp8-api.png)
+
 ```
 POST /api/etudiants
 HTTP/1.1 201
